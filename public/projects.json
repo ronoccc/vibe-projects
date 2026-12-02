@@ -41,6 +41,18 @@
     "url": "https://dd.tokei.xyz",
     "tagline": "Stay lucky. Stay alive.",
     "description": "A pixel-art top-down survival game. Play a top-hatted dealer, clear stages, dodge bounties and keep the heat down.",
-    "tags": ["game", "pixel art", "action"]
+    "tags": [
+      "game",
+      "pixel art",
+      "action"
+    ]
+  },
+  {
+    "slug": "openpack",
+    "name": "OpenPack",
+    "url": "https://web-production-f2f36.up.railway.app/",
+    "tagline": "Tear open packs of real art.",
+    "description": "Collect cards made from openly licensed artworks. Earn shards in Discord, tear open packs in 3D and build your collection.",
+    "tags": ["cards", "Discord", "3D"]
   }
 ]
