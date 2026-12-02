@@ -4,7 +4,7 @@
     "name": "Clean Co.",
     "url": "https://cc.tokei.xyz",
     "tagline": "Professional pressure washing. Mostly.",
-    "description": "A co-op 3D pressure washing game. Play solo or host a crew, scrub the grime and level up.",
+    "description": "A 3D pressure washing game you can play solo or with a crew. Clean things, level up, get paid.",
     "tags": [
       "game",
       "3D",
@@ -39,8 +39,8 @@
     "slug": "double-or-dead",
     "name": "Double or Dead",
     "url": "https://dd.tokei.xyz",
-    "tagline": "Stay lucky. Stay alive.",
-    "description": "A pixel-art top-down survival game. Play a top-hatted dealer, clear stages, dodge bounties and keep the heat down.",
+    "tagline": "Top-down pixel-art survival.",
+    "description": "Play as a top-hatted dealer. Clear stages, dodge bounties and keep the heat down.",
     "tags": [
       "game",
       "pixel art",
@@ -51,8 +51,8 @@
     "slug": "openpack",
     "name": "OpenPack",
     "url": "https://web-production-f2f36.up.railway.app/",
-    "tagline": "Tear open packs of real art.",
-    "description": "Collect cards made from openly licensed artworks. Earn shards in Discord, tear open packs in 3D and build your collection.",
+    "tagline": "Card packs made from open-licence art.",
+    "description": "Earn shards in Discord, open packs in 3D and build a collection of openly licensed artworks.",
     "tags": ["cards", "Discord", "3D"]
   }
 ]
