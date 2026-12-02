@@ -16,11 +16,12 @@
     "name": "Wizard Food",
     "url": "https://wizard.food",
     "tagline": "Shuffle up. Dig in.",
-    "description": "A free browser table for game nights. Import a deck, open a room and play with friends. No download, no rules engine.",
+    "description": "An unofficial Magic: The Gathering tabletop in the browser. Import a deck, open a room and play with friends. No download, no rules engine.",
     "tags": [
+      "MTG",
       "cards",
       "multiplayer",
-      "tabletop"
+      "fan project"
     ]
   },
   {

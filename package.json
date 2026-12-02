@@ -1,5 +1,5 @@
 {
-  "name": "vibe-projects",
+  "name": "tokei",
   "version": "1.0.0",
   "description": "",
   "scripts": {
@@ -15,3 +15,4 @@
   },
   "private": true
 }
+
