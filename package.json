@@ -1,0 +1,17 @@
+{
+  "name": "vibe-projects",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "serve public -l tcp://0.0.0.0:${PORT:-3000} --no-clipboard",
+    "shots": "node scripts/screenshots.mjs"
+  },
+  "type": "commonjs",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  },
+  "dependencies": {
+    "serve": "^14.2.8"
+  },
+  "private": true
+}

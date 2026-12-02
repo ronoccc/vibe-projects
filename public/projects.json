@@ -1,0 +1,46 @@
+[
+  {
+    "slug": "clean-co",
+    "name": "Clean Co.",
+    "url": "https://cc.tokei.xyz",
+    "tagline": "Professional pressure washing. Mostly.",
+    "description": "A co-op 3D pressure washing game. Play solo or host a crew, scrub the grime and level up.",
+    "tags": [
+      "game",
+      "3D",
+      "multiplayer"
+    ]
+  },
+  {
+    "slug": "wizard-food",
+    "name": "Wizard Food",
+    "url": "https://wizard.food",
+    "tagline": "Shuffle up. Dig in.",
+    "description": "A free browser table for game nights. Import a deck, open a room and play with friends. No download, no rules engine.",
+    "tags": [
+      "cards",
+      "multiplayer",
+      "tabletop"
+    ]
+  },
+  {
+    "slug": "choom-city",
+    "name": "Choom City Table",
+    "url": "https://choom.city",
+    "tagline": "Freeform sandbox · 1v1 · spectators",
+    "description": "An unofficial fan tabletop for the Cyberpunk card game. Drag cards, roll Gig dice and keep score.",
+    "tags": [
+      "cards",
+      "multiplayer",
+      "fan project"
+    ]
+  },
+  {
+    "slug": "double-or-dead",
+    "name": "Double or Dead",
+    "url": "https://dd.tokei.xyz",
+    "tagline": "Stay lucky. Stay alive.",
+    "description": "A pixel-art top-down survival game. Play a top-hatted dealer, clear stages, dodge bounties and keep the heat down.",
+    "tags": ["game", "pixel art", "action"]
+  }
+]
