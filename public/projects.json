@@ -71,5 +71,29 @@
       "games",
       "Discord"
     ]
+  },
+  {
+    "slug": "astrovox",
+    "name": "ASTROVOX",
+    "url": "https://av.tokei.xyz",
+    "tagline": "Mine a voxel planet.",
+    "description": "A voxel incremental. Break blocks off a planet, unlock constellation upgrades and work toward the core.",
+    "tags": [
+      "game",
+      "voxel",
+      "incremental"
+    ]
+  },
+  {
+    "slug": "habiit",
+    "name": "habiit",
+    "url": "https://habiit.app",
+    "tagline": "Build habits together.",
+    "description": "A cozy clubhouse for building habits together. Make a character, hang out and keep the streak going.",
+    "tags": [
+      "habits",
+      "social",
+      "3D"
+    ]
   }
 ]
