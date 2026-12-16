@@ -209,7 +209,7 @@
     const host = new URL(p.url).host;
     return h("div", {},
       h("a", { class: "shot", href: p.url, target: "_blank", rel: "noopener", "aria-label": "Open " + p.name },
-        h("img", { src: `shots/${p.slug}.jpg`, alt: `Screenshot of ${p.name}`, loading: "lazy", draggable: "false" })),
+        h("img", { src: `shots/${p.slug}.jpg?v=5`, alt: `Screenshot of ${p.name}`, loading: "lazy", draggable: "false" })),
       h("p", { class: "kv" }, h("b", { text: "<< Name: " }), p.name),
       h("p", { class: "kv" }, h("b", { text: "<< Host: " }), host),
       h("hr", { class: "sep" }),

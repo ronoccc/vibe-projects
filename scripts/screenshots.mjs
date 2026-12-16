@@ -20,7 +20,7 @@ for (const p of projects) {
     await page.goto(p.url, { waitUntil: "load", timeout: 45000 });
   }
   await page.waitForTimeout(2500);
-  await page.screenshot({ path: `public/shots/${p.slug}.jpg`, type: "jpeg", quality: 82 });
+  await page.screenshot({ path: `public/shots/${p.slug}.jpg`, type: "jpeg", quality: 82, timeout: 90000, animations: "disabled" });
   meta[p.slug] = {
     title: await page.title(),
     description: await page.evaluate(

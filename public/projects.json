@@ -95,5 +95,17 @@
       "social",
       "3D"
     ]
+  },
+  {
+    "slug": "manhattan-roll",
+    "name": "Manhattan Roll",
+    "url": "https://roll.tokei.xyz",
+    "tagline": "Roll, stick, grow.",
+    "description": "Roll Pip through a messy Manhattan and stick things to it. Hit the size goal before the timer runs out.",
+    "tags": [
+      "game",
+      "3D",
+      "rolling"
+    ]
   }
 ]

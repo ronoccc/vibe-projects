@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "**/*.@(html|css|js|json)",
+      "source": "**/*.@(html|css|js|json|jpg)",
       "headers": [{ "key": "Cache-Control", "value": "no-cache" }]
     },
     {
